@@ -59,7 +59,6 @@ function Entry({ e }: { e: ResumeEntry }) {
 export default function ResumePrint() {
   useEffect(() => {
     document.title = "Jacob Ota - Resume";
-    document.documentElement.dataset.theme = "light"; // always print on white
   }, []);
 
   return (
@@ -79,7 +78,10 @@ export default function ResumePrint() {
       <style>{`
         @page { size: Letter; margin: 0; }
         html, body { background: #fff !important; }
+        body::before { display: none; }
       `}</style>
+      {/* Only the printed resume uses Inter, so it is loaded here rather than for the whole site. */}
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
       <header style={{ textAlign: "center" }}>
         <h1 style={{ fontSize: "20pt", fontWeight: 800, letterSpacing: "-0.01em" }}>{header.name}</h1>

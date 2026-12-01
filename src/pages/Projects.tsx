@@ -9,27 +9,27 @@ export default function Projects() {
       <div className="container-page py-12 sm:py-16">
         <Stagger className="mb-12 max-w-2xl">
           <StaggerItem>
-            <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">Projects</h1>
+            <h1 className="font-display text-6xl font-extrabold leading-none tracking-[-0.035em] sm:text-8xl">Projects</h1>
           </StaggerItem>
           <StaggerItem>
-            <p className="mt-3 text-lg text-muted">
+            <p className="mt-5 text-lg leading-relaxed text-muted sm:text-xl">
               A mix of client work, personal builds, and school and training projects. Tap a card for details.
             </p>
           </StaggerItem>
         </Stagger>
 
-        <div className="space-y-14">
+        <div className="space-y-16">
           {groups.map((g) => {
             const items = projects.filter((p) => p.group === g.id);
             if (items.length === 0) return null;
             return (
               <Stagger as="section" key={g.id} step={0.12}>
                 <StaggerItem>
-                  <div className="mb-5 flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                    <h2 id={`group-${g.id}`} className="text-2xl font-bold tracking-tight">
+                  <div className="mb-6 flex flex-wrap items-baseline gap-x-4 gap-y-1">
+                    <h2 id={`group-${g.id}`} className="font-display text-3xl font-extrabold tracking-[-0.025em] sm:text-4xl">
                       {g.title}
                     </h2>
-                    <span className="text-sm text-muted">{g.blurb}</span>
+                    <span className="text-base font-medium text-muted">{g.blurb}</span>
                   </div>
                 </StaggerItem>
                 <div className="grid items-start gap-5 md:grid-cols-2">
@@ -45,7 +45,7 @@ export default function Projects() {
         </div>
 
         <Reveal className="mt-14">
-          <a href={contact.github} target="_blank" rel="noreferrer" className="btn btn-ghost">
+          <a href={contact.github} target="_blank" rel="noreferrer" className="btn btn-glass">
             More on GitHub
           </a>
         </Reveal>

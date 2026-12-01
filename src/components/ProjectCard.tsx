@@ -2,50 +2,57 @@ import { useId, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import type { Project } from "../data/projects";
 import StatusBadge from "./StatusBadge";
+import Screenshot from "./Screenshot";
 
 export default function ProjectCard({ project: p }: { project: Project }) {
   const [open, setOpen] = useState(false);
   const panelId = useId();
+  const logo = p.image && p.imageKind === "logo" ? p.image : null;
+  const shot = p.image && p.imageKind !== "logo" ? p.image : null;
 
   return (
-    <article className="card-lift rounded-2xl border border-line bg-surface">
+    <article className="card-lift panel rounded-[1.75rem]">
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
         aria-controls={panelId}
-        className="flex w-full flex-col gap-3 rounded-2xl p-5 text-left sm:p-6"
+        className="group flex w-full flex-col gap-3.5 rounded-[1.75rem] p-4 text-left focus-visible:![outline-offset:-5px] sm:p-5"
       >
-        <div className="flex flex-wrap items-center gap-2">
+        <span className="flex w-full items-center justify-between gap-4 px-1">
+          <h3 className="font-display text-xl font-extrabold leading-tight tracking-tight sm:text-2xl">{p.title}</h3>
+          <span
+            aria-hidden
+            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-teal transition-transform duration-300 ease-out group-hover:scale-110"
+          >
+            <motion.svg
+              animate={{ rotate: open ? 180 : 0 }}
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.25"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path d="M6 9l6 6 6-6" />
+            </motion.svg>
+          </span>
+        </span>
+        <span className="flex w-full flex-wrap items-center gap-2 px-1">
           <StatusBadge tone={p.statusTone} status={p.status} />
-          <span className="text-xs text-muted">
+          <span className="text-xs font-medium text-muted">
             {p.kind}
             {p.date ? ` · ${p.date}` : ""}
           </span>
-        </div>
-        <div className="flex items-start justify-between gap-4">
-          <h3 className="text-lg font-semibold leading-snug sm:text-xl">{p.title}</h3>
-          <motion.svg
-            animate={{ rotate: open ? 180 : 0 }}
-            width="20"
-            height="20"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            className="mt-1 shrink-0 text-muted"
-            aria-hidden
-          >
-            <path d="M6 9l6 6 6-6" />
-          </motion.svg>
-        </div>
-        <p className="text-sm leading-relaxed text-muted sm:text-base">{p.summary}</p>
-        <ul className="flex flex-wrap gap-2">
+        </span>
+        <span className="block px-1 text-[0.95rem] leading-relaxed text-muted sm:text-base">{p.summary}</span>
+        <span className="flex flex-wrap gap-2 px-1 pb-1">
           {p.tags.map((t) => (
-            <li key={t} className="tag">{t}</li>
+            <span key={t} className="tag">{t}</span>
           ))}
-        </ul>
+        </span>
       </button>
 
       <AnimatePresence initial={false}>
@@ -55,36 +62,28 @@ export default function ProjectCard({ project: p }: { project: Project }) {
             initial={{ height: 0, opacity: 0 }}
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.25, ease: "easeInOut" }}
+            transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
             className="overflow-hidden"
           >
-            <div className="border-t border-line px-5 pb-5 pt-4 sm:px-6 sm:pb-6">
-              {p.image && (
-                <img
-                  src={p.image}
-                  alt={p.imageKind === "logo" ? `${p.title} logo` : `${p.title} screenshot`}
-                  loading="lazy"
-                  className={
-                    p.imageKind === "logo"
-                      ? "mx-auto mb-4 block h-28 w-28 rounded-2xl border border-line"
-                      : "mb-4 w-full rounded-xl border border-line"
-                  }
-                />
+            <div className="mx-5 border-t border-line pb-6 pt-5 sm:mx-6">
+              {logo && <img src={logo} alt={`${p.title} logo`} loading="lazy" className="mx-auto mb-5 h-28 w-28 rounded-3xl" />}
+              {shot && (
+                <Screenshot src={shot} alt={`${p.title} screenshot`} className="mb-5" />
               )}
-              <ul className="list-disc space-y-2 pl-5 text-sm leading-relaxed sm:text-base">
+              <ul className="bullets">
                 {p.details.map((d) => (
                   <li key={d}>{d}</li>
                 ))}
               </ul>
               {p.links.length > 0 && (
-                <div className="mt-5 flex flex-wrap gap-3">
+                <div className="mt-6 flex flex-wrap gap-3">
                   {p.links.map((l, i) => (
                     <a
                       key={l.href}
                       href={l.href}
                       target="_blank"
                       rel="noreferrer"
-                      className={`btn ${i === 0 ? "btn-primary" : "btn-ghost"}`}
+                      className={`btn ${i === 0 ? "btn-primary" : "btn-glass"}`}
                     >
                       {l.label}
                     </a>

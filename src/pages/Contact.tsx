@@ -7,13 +7,16 @@ function Card({ href, label, value, icon, external }: { href: string; label: str
     <a
       href={href}
       {...(external ? { target: "_blank", rel: "noreferrer" } : {})}
-      className="card-lift group flex items-center gap-4 rounded-2xl border border-line bg-surface p-5"
+      className="card-lift glass group flex items-center gap-4 rounded-[1.75rem] p-4 pr-5 sm:gap-5 sm:p-5 sm:pr-7"
     >
-      <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-accent/10 text-accent">{icon}</span>
-      <span className="min-w-0">
-        <span className="block text-sm font-semibold">{label}</span>
-        <span className="block truncate text-sm text-muted">{value}</span>
+      <span aria-hidden className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-teal text-ink">{icon}</span>
+      <span className="min-w-0 flex-1">
+        <span className="block font-display text-xl font-extrabold tracking-tight sm:text-2xl">{label}</span>
+        <span className="block break-all text-sm font-medium text-muted sm:text-base">{value}</span>
       </span>
+      <svg aria-hidden {...svg} className="shrink-0 transition-transform duration-300 ease-out group-hover:translate-x-1.5 motion-reduce:!transform-none">
+        <path d="M5 12h14M13 6l6 6-6 6" />
+      </svg>
     </a>
   );
 }
@@ -23,12 +26,12 @@ const svg = { width: 24, height: 24, viewBox: "0 0 24 24", fill: "none", stroke:
 export default function Contact() {
   return (
     <Page>
-      <Stagger className="container-page max-w-2xl py-12 sm:py-16">
+      <Stagger className="container-page !max-w-3xl py-12 sm:py-16">
         <StaggerItem>
-          <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">Contact</h1>
+          <h1 className="font-display text-6xl font-extrabold leading-none tracking-[-0.035em] sm:text-8xl">Contact</h1>
         </StaggerItem>
         <StaggerItem>
-          <p className="mt-3 text-lg text-muted">
+          <p className="mt-5 text-lg leading-relaxed text-muted sm:text-xl">
             I’m happy in my remote role at College Board, but I also take on contract work as a web developer,
             building and reworking sites for small businesses. If you have a project in mind, email me and tell me
             about it.

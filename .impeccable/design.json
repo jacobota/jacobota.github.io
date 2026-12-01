@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-27T00:00:00Z",
+  "title": "Design System: Jacob Ota",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Charcoal Ground",
+        "canonical": "rgb(41 45 47)",
+        "tonalRamp": [
+          "oklch(15% 0.007 225)",
+          "oklch(27% 0.007 225)",
+          "oklch(39% 0.007 225)",
+          "oklch(50% 0.007 225)",
+          "oklch(62% 0.007 225)",
+          "oklch(74% 0.007 225)",
+          "oklch(85% 0.007 225)",
+          "oklch(95% 0.007 225)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Cream",
+        "canonical": "rgb(242 233 214)",
+        "tonalRamp": [
+          "oklch(15% 0.028 88)",
+          "oklch(27% 0.028 88)",
+          "oklch(39% 0.028 88)",
+          "oklch(50% 0.028 88)",
+          "oklch(62% 0.028 88)",
+          "oklch(74% 0.028 88)",
+          "oklch(85% 0.028 88)",
+          "oklch(95% 0.028 88)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Page Text",
+        "canonical": "rgb(242 233 214)",
+        "tonalRamp": [
+          "oklch(15% 0.028 88)",
+          "oklch(27% 0.028 88)",
+          "oklch(39% 0.028 88)",
+          "oklch(50% 0.028 88)",
+          "oklch(62% 0.028 88)",
+          "oklch(74% 0.028 88)",
+          "oklch(85% 0.028 88)",
+          "oklch(95% 0.028 88)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Secondary Text",
+        "canonical": "rgb(204 197 181)",
+        "tonalRamp": [
+          "oklch(15% 0.022 88)",
+          "oklch(27% 0.022 88)",
+          "oklch(39% 0.022 88)",
+          "oklch(50% 0.022 88)",
+          "oklch(62% 0.022 88)",
+          "oklch(74% 0.022 88)",
+          "oklch(85% 0.022 88)",
+          "oklch(95% 0.022 88)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Rule Line",
+        "canonical": "rgb(80 86 88)",
+        "tonalRamp": [
+          "oklch(15% 0.007 215)",
+          "oklch(27% 0.007 215)",
+          "oklch(39% 0.007 215)",
+          "oklch(50% 0.007 215)",
+          "oklch(62% 0.007 215)",
+          "oklch(74% 0.007 215)",
+          "oklch(85% 0.007 215)",
+          "oklch(95% 0.007 215)"
+        ]
+      },
+      "teal": {
+        "role": "primary",
+        "displayName": "Clear Teal",
+        "canonical": "rgb(84 212 192)",
+        "tonalRamp": [
+          "oklch(15% 0.048 180)",
+          "oklch(27% 0.072 180)",
+          "oklch(39% 0.102 180)",
+          "oklch(50% 0.120 180)",
+          "oklch(62% 0.120 180)",
+          "oklch(74% 0.108 180)",
+          "oklch(85% 0.078 180)",
+          "oklch(95% 0.036 180)"
+        ]
+      },
+      "teal-soft": {
+        "role": "primary",
+        "displayName": "Shallow Teal",
+        "canonical": "rgb(174 234 223)",
+        "tonalRamp": [
+          "oklch(15% 0.026 180)",
+          "oklch(27% 0.039 180)",
+          "oklch(39% 0.055 180)",
+          "oklch(50% 0.065 180)",
+          "oklch(62% 0.065 180)",
+          "oklch(74% 0.059 180)",
+          "oklch(85% 0.042 180)",
+          "oklch(95% 0.019 180)"
+        ]
+      },
+      "teal-shadow": {
+        "role": "primary",
+        "displayName": "Deep Teal Shade",
+        "canonical": "rgb(16 112 99)",
+        "tonalRamp": [
+          "oklch(15% 0.034 180)",
+          "oklch(27% 0.051 180)",
+          "oklch(39% 0.072 180)",
+          "oklch(50% 0.085 180)",
+          "oklch(62% 0.085 180)",
+          "oklch(74% 0.077 180)",
+          "oklch(85% 0.055 180)",
+          "oklch(95% 0.026 180)"
+        ]
+      },
+      "charcoal": {
+        "role": "neutral",
+        "displayName": "Deep Charcoal",
+        "canonical": "rgb(30 33 35)",
+        "tonalRamp": [
+          "oklch(15% 0.006 230)",
+          "oklch(27% 0.006 230)",
+          "oklch(39% 0.006 230)",
+          "oklch(50% 0.006 230)",
+          "oklch(62% 0.006 230)",
+          "oklch(74% 0.006 230)",
+          "oklch(85% 0.006 230)",
+          "oklch(95% 0.006 230)"
+        ]
+      },
+      "teal-deep": {
+        "role": "primary",
+        "displayName": "Deep Teal",
+        "canonical": "rgb(11 118 104)",
+        "tonalRamp": [
+          "oklch(15% 0.08 178)",
+          "oklch(27% 0.08 178)",
+          "oklch(39% 0.08 178)",
+          "oklch(50% 0.08 178)",
+          "oklch(62% 0.08 178)",
+          "oklch(74% 0.08 178)",
+          "oklch(85% 0.08 178)",
+          "oklch(95% 0.08 178)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home greeting."
+      },
+      "page-title": {
+        "displayName": "Page Title",
+        "purpose": "Top heading of inner pages."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card, entry and link titles."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Page intros."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Paragraphs and bullets."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Button labels."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Status badges and tags."
+      }
+    },
+    "shadows": [
+      {
+        "name": "glass-rest",
+        "value": "inset 0 1px 0 rgb(255 255 255 / 0.65), 0 1px 2px rgb(0 0 0 / 0.2), 0 24px 48px -26px rgb(0 0 0 / 0.65)",
+        "purpose": "Every standard glass surface."
+      },
+      {
+        "name": "glass-button",
+        "value": "inset 0 1px 0 rgb(255 255 255 / 0.95), inset 0 -8px 14px -12px rgb(17 23 23 / 0.28), 0 12px 22px -16px rgb(17 23 23 / 0.5)",
+        "purpose": "Secondary buttons."
+      },
+      {
+        "name": "teal-button",
+        "value": "inset 0 1px 0 rgb(255 255 255 / 0.65), inset 0 -8px 14px -10px rgb(17 23 23 / 0.3), 0 14px 26px -16px rgb(16 112 99 / 0.85)",
+        "purpose": "Primary buttons."
+      },
+      {
+        "name": "card-hover",
+        "value": "inset 0 1px 0 rgb(255 255 255 / 0.65), 0 28px 44px -26px rgb(0 0 0 / 0.75)",
+        "purpose": "Lifted cards."
+      },
+      {
+        "name": "photo",
+        "value": "0 18px 34px -20px rgb(0 0 0 / 0.7)",
+        "purpose": "Gallery tiles."
+      },
+      {
+        "name": "photo-viewer",
+        "value": "0 30px 60px -30px rgb(0 0 0 / 0.8)",
+        "purpose": "Enlarged photo."
+      },
+      {
+        "name": "progress-line",
+        "value": "0 2px 8px rgb(16 112 99 / 0.45)",
+        "purpose": "Route progress line."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-liquid",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Shared ease-out for hovers, reveals and header."
+      },
+      {
+        "name": "reveal",
+        "value": "1.2s, 32px rise, 160ms stagger",
+        "purpose": "Scroll reveals."
+      },
+      {
+        "name": "menu-highlight-spring",
+        "value": "spring(stiffness 380, damping 32)",
+        "purpose": "The teal highlight gliding between menu rows."
+      },
+      {
+        "name": "button-sheen",
+        "value": "transform 0.7s cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Light band across buttons."
+      },
+      {
+        "name": "card-lift",
+        "value": "translate 0.35s cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Card hover."
+      },
+      {
+        "name": "page",
+        "value": "0.25s ease-out",
+        "purpose": "Route transitions."
+      },
+      {
+        "name": "progress",
+        "value": "0.95s ease-out",
+        "purpose": "Route progress line."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "short-menu",
+        "value": "(max-height: 500px)"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main action of a group.",
+      "html": "<button class=\"ds-btn-primary\">Get in touch</button>",
+      "css": ".ds-btn-primary { font-family: Figtree, ui-sans-serif, system-ui, sans-serif; position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600; color: rgb(var(--charcoal, 30 33 35)); border: 1px solid rgb(255 255 255 / 0.8); -webkit-backdrop-filter: blur(14px) saturate(1.7); backdrop-filter: blur(14px) saturate(1.7); cursor: pointer; transition: background-color 0.35s ease, box-shadow 0.35s ease, translate 0.35s cubic-bezier(0.22, 1, 0.36, 1), scale 0.15s ease; } .ds-btn-primary::after { content: ''; position: absolute; top: -20%; bottom: -20%; left: 0; width: 45%; z-index: -1; pointer-events: none; background: linear-gradient(100deg, transparent, rgb(255 255 255 / 0.85), transparent); transform: translateX(-130%) skewX(-18deg); transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1); } .ds-btn-primary:active { scale: 0.97; } @media (hover: hover) { .ds-btn-primary:hover { translate: 0 -2px; } .ds-btn-primary:hover::after { transform: translateX(330%) skewX(-18deg); } } .ds-btn-primary:focus-visible { outline: 2px solid rgb(var(--charcoal, 30 33 35)); outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-btn-primary::after { display: none; } } .ds-btn-primary { background: linear-gradient(180deg, rgb(84 212 192 / 0.88), rgb(84 212 192 / 0.98)); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.65), inset 0 -8px 14px -10px rgb(17 23 23 / 0.3), 0 14px 26px -16px rgb(16 112 99 / 0.85); } @media (hover: hover) { .ds-btn-primary:hover { box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.8), 0 20px 30px -16px rgb(16 112 99 / 0.9); } }"
+    },
+    {
+      "name": "Glass Button",
+      "kind": "button",
+      "refersTo": "button-glass",
+      "description": "Secondary actions and the Menu button.",
+      "html": "<button class=\"ds-btn-glass\">View projects</button>",
+      "css": ".ds-btn-glass { font-family: Figtree, ui-sans-serif, system-ui, sans-serif; position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border-radius: 9999px; font-size: 0.95rem; font-weight: 600; color: rgb(var(--charcoal, 30 33 35)); border: 1px solid rgb(255 255 255 / 0.8); -webkit-backdrop-filter: blur(14px) saturate(1.7); backdrop-filter: blur(14px) saturate(1.7); cursor: pointer; transition: background-color 0.35s ease, box-shadow 0.35s ease, translate 0.35s cubic-bezier(0.22, 1, 0.36, 1), scale 0.15s ease; } .ds-btn-glass::after { content: ''; position: absolute; top: -20%; bottom: -20%; left: 0; width: 45%; z-index: -1; pointer-events: none; background: linear-gradient(100deg, transparent, rgb(255 255 255 / 0.85), transparent); transform: translateX(-130%) skewX(-18deg); transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1); } .ds-btn-glass:active { scale: 0.97; } @media (hover: hover) { .ds-btn-glass:hover { translate: 0 -2px; } .ds-btn-glass:hover::after { transform: translateX(330%) skewX(-18deg); } } .ds-btn-glass:focus-visible { outline: 2px solid rgb(var(--charcoal, 30 33 35)); outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-btn-glass::after { display: none; } } .ds-btn-glass { background: linear-gradient(180deg, rgb(var(--paper, 242 233 214) / 0.75), rgb(var(--paper, 242 233 214) / 0.45)); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.95), inset 0 -8px 14px -12px rgb(17 23 23 / 0.28), 0 12px 22px -16px rgb(17 23 23 / 0.5); } @media (hover: hover) { .ds-btn-glass:hover { background-color: rgb(174 234 223 / 0.75); } }"
+    },
+    {
+      "name": "Header Bar",
+      "kind": "nav",
+      "refersTo": "header-bar",
+      "description": "Charcoal-glass header with cream wordmark and cream Menu button.",
+      "html": "<div class=\"ds-header\"><a class=\"ds-header-name\" href=\"#\">Jacob Ota</a><button class=\"ds-header-menu\">Menu</button></div>",
+      "css": ".ds-header { background: linear-gradient(145deg, rgb(var(--paper, 242 233 214) / 0.78), rgb(var(--paper, 242 233 214) / 0.52)); -webkit-backdrop-filter: blur(18px) saturate(1.6); backdrop-filter: blur(18px) saturate(1.6); border: 1px solid rgb(255 255 255 / 0.75); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.65), 0 1px 2px rgb(0 0 0 / 0.2), 0 24px 48px -26px rgb(0 0 0 / 0.65); display: flex; align-items: center; justify-content: space-between; height: 64px; padding: 0 8px 0 20px; border-radius: 9999px; } .ds-header-name { font-family: 'Bricolage Grotesque', Figtree, sans-serif; font-size: 1.25rem; font-weight: 800; letter-spacing: -0.025em; color: rgb(var(--charcoal, 30 33 35)); text-decoration: none; } .ds-header-menu { font-family: Figtree, ui-sans-serif, system-ui, sans-serif; min-height: 48px; padding: 0 20px; border-radius: 9999px; border: 1px solid rgb(255 255 255 / 0.8); background: rgb(var(--paper, 242 233 214) / 0.6); color: rgb(var(--charcoal, 30 33 35)); font-weight: 600; font-size: 0.95rem; cursor: pointer; } .ds-header-menu:hover { background: rgb(174 234 223 / 0.75); } .ds-header-menu:focus-visible { outline: 2px solid rgb(var(--charcoal, 30 33 35)); outline-offset: 3px; } .ds-header-name:focus-visible { outline: 2px solid rgb(var(--charcoal, 30 33 35)); outline-offset: 3px; }"
+    },
+    {
+      "name": "Menu Dropdown",
+      "kind": "nav",
+      "refersTo": "menu-dropdown",
+      "description": "Frosted panel of pages with one gliding teal highlight; the highlighted row is the current or hovered page.",
+      "html": "<nav class=\"ds-menu\"><a class=\"ds-menu-item\" href=\"#\">Resume</a><a class=\"ds-menu-item ds-menu-item-active\" href=\"#\">Projects</a></nav>",
+      "css": ".ds-menu { width: 320px; padding: 8px; border-radius: 28px; background: linear-gradient(145deg, rgb(242 233 214 / 0.86), rgb(242 233 214 / 0.7)); -webkit-backdrop-filter: blur(24px) saturate(1.8); backdrop-filter: blur(24px) saturate(1.8); border: 1px solid rgb(255 255 255 / 0.75); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.9), 0 22px 44px -26px rgb(17 23 23 / 0.38); } .ds-menu-item { display: flex; align-items: center; min-height: 56px; padding: 0 20px; border-radius: 20px; font-family: 'Bricolage Grotesque', Figtree, sans-serif; font-size: 1.5rem; font-weight: 600; letter-spacing: -0.025em; color: rgb(30 33 35); text-decoration: none; } .ds-menu-item-active, .ds-menu-item:hover, .ds-menu-item:focus-visible { background: rgb(84 212 192 / 0.8); } .ds-menu-item:focus-visible { outline: 2px solid rgb(30 33 35); outline-offset: 3px; }"
+    },
+    {
+      "name": "Project Card",
+      "kind": "card",
+      "refersTo": "glass-card",
+      "description": "Expandable glass card, shown closed, with its teal disc toggle.",
+      "html": "<button class=\"ds-card\" aria-expanded=\"false\"><span class=\"ds-card-top\"><span class=\"ds-card-title\">DJB Golf</span><span class=\"ds-card-disc\" aria-hidden=\"true\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9l6 6 6-6\"/></svg></span></span><span class=\"ds-card-summary\">A performance website for PGA golf professional Darren Black.</span></button>",
+      "css": ".ds-card { background: linear-gradient(145deg, rgb(var(--paper, 242 233 214) / 0.78), rgb(var(--paper, 242 233 214) / 0.52)); -webkit-backdrop-filter: blur(18px) saturate(1.6); backdrop-filter: blur(18px) saturate(1.6); border: 1px solid rgb(255 255 255 / 0.75); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.65), 0 1px 2px rgb(0 0 0 / 0.2), 0 24px 48px -26px rgb(0 0 0 / 0.65); font-family: Figtree, ui-sans-serif, system-ui, sans-serif; display: flex; flex-direction: column; gap: 14px; width: 100%; padding: 20px; border-radius: 1.75rem; text-align: left; color: rgb(var(--charcoal, 30 33 35)); cursor: pointer; transition: translate 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease; } .ds-card:hover { translate: 0 -4px; border-color: rgb(var(--teal, 84 212 192)); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.65), 0 28px 44px -26px rgb(0 0 0 / 0.75); } .ds-card:focus-visible { outline: 2px solid rgb(var(--charcoal, 30 33 35)); outline-offset: 3px; } .ds-card-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; } .ds-card-title { font-family: 'Bricolage Grotesque', Figtree, sans-serif; font-size: 1.5rem; font-weight: 800; letter-spacing: -0.025em; } .ds-card-disc { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; flex-shrink: 0; border-radius: 9999px; background: rgb(var(--teal, 84 212 192)); transition: transform 0.3s ease-out; } .ds-card:hover .ds-card-disc { transform: scale(1.1); } .ds-card-summary { font-size: 1rem; line-height: 1.625; color: rgb(var(--muted, 76 76 72)); }"
+    },
+    {
+      "name": "Status Badges and Tag",
+      "kind": "chip",
+      "refersTo": "status-live",
+      "description": "Project status pills and a technology tag.",
+      "html": "<span class=\"ds-badge ds-live\"><i></i>Live</span> <span class=\"ds-badge ds-progress\">In design</span> <span class=\"ds-badge ds-done\">Done</span> <span class=\"ds-badge ds-done ds-tag\">Drupal</span>",
+      "css": ".ds-badge { font-family: Figtree, ui-sans-serif, system-ui, sans-serif; display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: 9999px; font-size: 0.75rem; font-weight: 600; color: rgb(var(--charcoal, 30 33 35)); } .ds-badge i { width: 8px; height: 8px; border-radius: 9999px; background: rgb(var(--charcoal, 30 33 35)); } .ds-live { background: rgb(var(--teal, 84 212 192)); } .ds-progress { background: rgb(var(--teal-soft, 174 234 223)); } .ds-done { background: rgb(var(--ground, 41 45 47) / 0.7); } .ds-tag { font-weight: 500; }"
+    },
+    {
+      "name": "Skill Chip",
+      "kind": "chip",
+      "refersTo": "skill-chip",
+      "description": "Glass pill with a monochrome icon; fills teal on hover.",
+      "html": "<span class=\"ds-skill\"><svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M3 5v14a9 3 0 0 0 18 0V5\"/><path d=\"M3 12a9 3 0 0 0 18 0\"/></svg>SQL</span>",
+      "css": ".ds-skill { background: linear-gradient(145deg, rgb(var(--paper, 242 233 214) / 0.78), rgb(var(--paper, 242 233 214) / 0.52)); -webkit-backdrop-filter: blur(18px) saturate(1.6); backdrop-filter: blur(18px) saturate(1.6); border: 1px solid rgb(255 255 255 / 0.75); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.65), 0 1px 2px rgb(0 0 0 / 0.2), 0 24px 48px -26px rgb(0 0 0 / 0.65); font-family: Figtree, ui-sans-serif, system-ui, sans-serif; display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 9999px; font-size: 1rem; font-weight: 600; color: rgb(var(--charcoal, 30 33 35)); transition: background-color 0.25s ease, translate 0.25s ease; } .ds-skill svg { transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1); } .ds-skill:hover { background: rgb(var(--teal, 84 212 192)); translate: 0 -2px; } .ds-skill:hover svg { transform: scale(1.25) rotate(-8deg); }"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "description": "Inline link with a teal underline that grows into a highlight.",
+      "html": "<a class=\"ds-link\" href=\"#\">contact page</a>",
+      "css": ".ds-link { font-family: Figtree, ui-sans-serif, system-ui, sans-serif; font-weight: 600; color: rgb(var(--charcoal, 30 33 35)); text-decoration: none; background: linear-gradient(rgb(var(--teal, 84 212 192)), rgb(var(--teal, 84 212 192))) 0 100% / 100% 0.18em no-repeat; transition: background-size 0.3s cubic-bezier(0.22, 1, 0.36, 1); } .ds-link:hover { background-size: 100% 100%; } .ds-link:focus-visible { outline: 2px solid rgb(var(--charcoal, 30 33 35)); outline-offset: 3px; }"
+    },
+    {
+      "name": "Section Heading",
+      "kind": "custom",
+      "description": "Headline over a short teal bar.",
+      "html": "<div><h2 class=\"ds-heading\">Side projects</h2><span class=\"ds-heading-bar\"></span></div>",
+      "css": ".ds-heading { font-family: 'Bricolage Grotesque', Figtree, sans-serif; margin: 0; font-size: 3rem; font-weight: 800; line-height: 1.05; letter-spacing: -0.025em; color: rgb(var(--charcoal, 30 33 35)); } .ds-heading-bar { display: block; width: 64px; height: 6px; margin-top: 16px; border-radius: 9999px; background: rgb(var(--teal, 84 212 192)); }"
+    },
+    {
+      "name": "Photo Caption",
+      "kind": "custom",
+      "refersTo": "photo-caption",
+      "description": "Strong-glass label over a photo.",
+      "html": "<span class=\"ds-caption\">Golf with Friends</span>",
+      "css": ".ds-caption { background: linear-gradient(145deg, rgb(var(--paper, 242 233 214) / 0.86), rgb(var(--paper, 242 233 214) / 0.7)); -webkit-backdrop-filter: blur(24px) saturate(1.8); backdrop-filter: blur(24px) saturate(1.8); font-family: Figtree, ui-sans-serif, system-ui, sans-serif; display: inline-block; padding: 8px 14px; border-radius: 0.75rem; border: 1px solid rgb(255 255 255 / 0.75); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.9), 0 22px 44px -26px rgb(17 23 23 / 0.38); font-size: 0.875rem; font-weight: 600; color: rgb(var(--charcoal, 30 33 35)); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Clear Water",
+    "overview": "Frosted liquid glass floating over soft light. The page is a charcoal ground with a few fixed, faint pools of teal and cream light behind it. Content sits on slightly translucent cream panels that blur whatever passes underneath. The type is very large and heavy: cream on charcoal, charcoal on cream.\n\nEverything that can be touched is rounded and behaves like a physical object: buttons lift and catch a sweep of light, a teal highlight glides between menu rows, cards rise a few pixels and take a teal edge. Teal is the one accent and it marks actions, current states and small points of emphasis. Real photographs and real screenshots supply every other color on the page.\n\nThere is one color scheme, led by charcoal. A card-grid developer portfolio look and theme switching are confirmed rejections.",
+    "keyCharacteristics": [
+      "One color scheme split 60 / 30 / 10: charcoal ground, cream glass, light teal.",
+      "Huge, tightly tracked Bricolage Grotesque headings over quiet Figtree text.",
+      "Frosted glass with a bright top edge and a soft, low drop shadow.",
+      "Pills, circles and generously rounded panels.",
+      "Springy, tactile hover and press responses, limited to hover-capable devices.",
+      "Phones are a first-class layout, with smaller and fainter background light."
+    ],
+    "rules": [
+      {
+        "name": "The 60-30-10 Rule",
+        "body": "Charcoal is the dominant color at about 60% of a screen, cream about 30%, light teal about 10%.",
+        "section": "colors"
+      },
+      {
+        "name": "The Charcoal on Teal Rule",
+        "body": "Teal is a surface, bar or underline. It is not a text color. Anything written on teal is Deep Charcoal.",
+        "section": "colors"
+      },
+      {
+        "name": "The Surround Focus Rule",
+        "body": "The focus ring is a 2px outline offset by 3px, colored for the surface around the element: cream on the charcoal page, charcoal inside cream panels.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Bricolage Grotesque speaks names, headings and glass captions. Figtree does the reading and the controls.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tight Big Type Rule",
+        "body": "The larger the heading, the tighter it is set: -0.038em for the display, -0.035em for page titles, -0.025em for headings and titles. Body text keeps normal tracking.",
+        "section": "typography"
+      },
+      {
+        "name": "The Real Work Rule",
+        "body": "Photographs and screenshots are shown large and in color, with crop positions chosen to keep faces in frame.",
+        "section": "layout"
+      },
+      {
+        "name": "The Light Behind Glass Rule",
+        "body": "Glass needs something to refract. Keep the fixed light behind the page whenever glass is used.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Sibling Glass Rule",
+        "body": "A blurred element is never the parent of a floating glass element. The header's glass is its own layer behind the content so the menu dropdown can blur the page.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Teal Shade Rule",
+        "body": "Teal buttons cast a Deep Teal Shade shadow. Cream glass, photos and lifted cards cast a black shadow on the charcoal.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Long List Rule",
+        "body": "Repeated entries in a long list use the charcoal panel; cream is kept for the footer, buttons, menu, captions and a few key cards.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "**Do** keep one color scheme and the 60 / 30 / 10 split of charcoal, cream glass and light teal.",
+      "**Do** build raised surfaces from the glass recipe: cream gradient, backdrop blur, white edge and the soft low shadow.",
+      "**Do** keep the reduced-transparency fallback of solid cream for every new glass surface.",
+      "**Do** set text in Deep Charcoal or secondary text, including on teal.",
+      "**Do** make controls pills or circles, with buttons at least 48px tall.",
+      "**Do** limit lifts, swells and sheens to hover-capable devices, and give keyboard focus a visible equivalent.",
+      "**Do** animate with transform, opacity and the shared easing, and respect reduced motion.",
+      "**Do** keep navigation as the Menu button and its frosted dropdown panel at every width."
+    ],
+    "donts": [
+      "**Don't** add a dark mode or theme switcher.",
+      "**Don't** use teal as a text color or as the dominant page color.",
+      "**Don't** add arrow icons to the menu rows.",
+      "**Don't** nest floating glass inside another blurred element.",
+      "**Don't** use hard-edged or offset shadows; shadows here are soft and pulled in beneath the object.",
+      "**Don't** introduce a second accent hue; other color comes from photographs, screenshots and project logos.",
+      "**Don't** carry the print-only resume view's styling (Inter, black on white) into the web pages. It is outside this system."
+    ]
+  }
+}
