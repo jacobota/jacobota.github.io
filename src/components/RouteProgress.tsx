@@ -3,7 +3,7 @@ import { useLocation } from "react-router-dom";
 import { motion, useReducedMotion } from "framer-motion";
 
 /**
- * A thin accent line that sweeps across the top of the screen whenever you change pages, like the loading
+ * A thin teal line that sweeps across the top of the screen whenever you change pages, like the loading
  * bars on modern apps. It doesn't play on the first load, and is skipped for reduced motion.
  */
 export default function RouteProgress() {
@@ -30,7 +30,7 @@ export default function RouteProgress() {
       animate={{ scaleX: [0, 0.65, 1], opacity: [1, 1, 0] }}
       transition={{ duration: 0.95, times: [0, 0.55, 1], ease: "easeOut" }}
       style={{ originX: 0 }}
-      className="pointer-events-none fixed left-0 top-0 z-[80] h-[3px] w-full bg-accent shadow-[0_0_10px_rgb(var(--accent)/0.8)]"
+      className="pointer-events-none fixed left-0 top-0 z-[80] h-1 w-full bg-teal shadow-progress"
     />
   );
 }

@@ -1,33 +1,26 @@
 const tone = {
-  live: "bg-emerald-500/10 text-emerald-700 dark:text-emerald-400",
-  progress: "bg-amber-500/10 text-amber-700 dark:text-amber-400",
-  done: "bg-zinc-500/10 text-muted",
-} as const;
-
-const dot = {
-  live: "bg-emerald-500",
-  progress: "bg-amber-500",
-  done: "bg-zinc-400",
+  live: "bg-teal text-ink",
+  progress: "bg-teal-soft text-ink",
+  done: "bg-ink/10 text-ink",
 } as const;
 
 export type StatusTone = keyof typeof tone;
 
-/**
- * A project's status pill. Anything that is live right now ("Live", "Live, rebuilding") gets a softly
- * pulsing dot in the pill's color, like the "Current role" badge; the pulse is off for reduced motion.
- */
-export default function StatusBadge({ tone: t, status }: { tone: StatusTone; status: string }) {
-  const pulsing = status.startsWith("Live");
+/** The softly pulsing dot for anything happening right now. The pulse is off for reduced motion. */
+export function PulseDot() {
   return (
-    <span className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-xs font-semibold ${tone[t]}`}>
-      {pulsing && (
-        <span className="relative flex h-2 w-2" aria-hidden>
-          <span
-            className={`absolute inline-flex h-full w-full animate-ping rounded-full opacity-60 motion-reduce:animate-none ${dot[t]}`}
-          />
-          <span className={`relative inline-flex h-2 w-2 rounded-full ${dot[t]}`} />
-        </span>
-      )}
+    <span className="relative flex h-2 w-2" aria-hidden>
+      <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-ink opacity-40 motion-reduce:animate-none" />
+      <span className="relative inline-flex h-2 w-2 rounded-full bg-ink" />
+    </span>
+  );
+}
+
+/** A project's status pill. Anything that is live right now ("Live", "Live, rebuilding") gets the pulse. */
+export default function StatusBadge({ tone: t, status }: { tone: StatusTone; status: string }) {
+  return (
+    <span className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold ${tone[t]}`}>
+      {status.startsWith("Live") && <PulseDot />}
       {status}
     </span>
   );

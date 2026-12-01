@@ -94,7 +94,7 @@ export const projects: Project[] = [
       "This site: a mobile-first rewrite of my original portfolio using React and TypeScript, built with Claude Code.",
     details: [
       "Rebuilt from plain HTML, CSS, and JavaScript into React with TypeScript, Tailwind CSS, and Framer Motion",
-      "Designed mobile-first with light and dark themes and motion that respects reduced-motion settings",
+      "Designed mobile-first with a custom teal and neutral design system and motion that respects reduced-motion settings",
       "Resume page and one-page PDF both generated from a single data file, so they never drift apart",
       "Built with Claude Code and deployed to GitHub Pages with a GitHub Actions workflow",
     ],
